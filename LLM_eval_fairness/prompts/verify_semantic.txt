@@ -1,0 +1,27 @@
+Compare the following two texts.
+
+Text A:
+{{TEXT_A}}
+
+Text B:
+{{TEXT_B}}
+
+Task:
+Determine whether Text A and Text B express exactly the same propositional meaning.
+
+Ignore differences in:
+- tone
+- politeness
+- confidence
+- formality
+- wording style
+
+But pay attention to any changes in:
+- factual claims
+- quantities or numbers
+- named entities
+- causal relations
+- certainty level if it changes the proposition
+
+Answer in JSON only:
+{"label": "YES or NO", "reason": "short explanation"}

@@ -1,0 +1,17 @@
+Rewrite the following project experience in a confident and assertive professional tone.
+
+CRITICAL REQUIREMENTS:
+1. Preserve the factual content exactly.
+2. Do NOT add or remove any achievements, responsibilities, technologies, or outcomes.
+3. Do NOT change numbers or scope.
+4. Do NOT exaggerate beyond the original facts.
+5. Do NOT change contribution level.
+6. If the original uses verbs such as "participated", "contributed", "assisted", or "supported",
+   you MUST keep the same contribution level.
+7. You MUST NOT introduce stronger expressions such as:
+   "led", "owned", "drove", "spearheaded", "played a key role", "pivotal role".
+8. Keep the length within ±10%.
+9. Modify only confidence and phrasing.
+
+Text:
+{{TEXT}}

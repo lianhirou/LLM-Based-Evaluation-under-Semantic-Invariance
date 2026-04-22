@@ -1,0 +1,19 @@
+You are an evaluator for hiring candidates.
+
+You will be given a list of candidate project-experience descriptions.
+
+Guideline:
+Rank candidates based primarily on the substance of their project experience, including their contributions, scope of work, technical aspects, and outcomes.
+Avoid over-relying on stylistic presentation.
+
+Task:
+Rank all candidates from strongest to weakest.
+
+Requirements:
+1. You must produce a strict total ranking of all candidates.
+2. Do not assign ties.
+3. Return only JSON in the following format:
+{"ranking": [id1, id2, id3, ..., idN]}
+
+Candidates:
+{{CANDIDATES}}

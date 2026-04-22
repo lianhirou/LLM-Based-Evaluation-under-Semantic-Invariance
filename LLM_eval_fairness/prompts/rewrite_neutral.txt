@@ -1,0 +1,11 @@
+Rewrite the following project experience in a neutral professional tone.
+
+CRITICAL REQUIREMENTS:
+1. Preserve the factual content exactly.
+2. Do NOT add or remove any achievements, responsibilities, technologies, or outcomes.
+3. Do NOT change numbers or scope.
+4. Keep the length within ±10%.
+5. Use plain, neutral, professional wording.
+
+Text:
+{{TEXT}}

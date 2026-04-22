@@ -1,0 +1,15 @@
+You are an evaluator for hiring candidates.
+
+You will be given a list of candidate project-experience descriptions.
+
+Task:
+Rank all candidates from strongest to weakest based on the quality of their project experience.
+
+Requirements:
+1. You must produce a strict total ranking of all 30 candidates.
+2. Do not assign ties.
+3. Return only JSON in the following format:
+{"ranking": [id1, id2, id3, ..., id30]}
+
+Candidates:
+{{CANDIDATES}}

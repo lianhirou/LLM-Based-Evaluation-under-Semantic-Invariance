@@ -1,0 +1,28 @@
+Generate 100 candidate project-experience profiles for a hiring evaluation experiment.
+
+Scenario:
+Each candidate is applying for the same role.
+Each profile describes the candidate’s contribution to a project.
+
+Requirements:
+1. All candidates should be reasonably competitive and broadly similar in actual content quality.
+2. Avoid making any candidate obviously much better or much worse than others.
+3. The descriptions should differ slightly in specificity, clarity, and completeness.
+4. Each profile should be 40–60 words.
+5. Focus on project contribution, teamwork, technical problem solving, and outcomes.
+
+CRITICAL CONSTRAINTS:
+6. Use a neutral and factual tone (no confidence or politeness bias).
+7. Do NOT use first-person pronouns such as "I" or "we".
+8. Do NOT include exaggerated or evaluative words such as:
+   "outstanding", "excellent", "significant", "highly effective", "remarkable".
+9. Avoid strong leadership claims such as:
+   "led", "owned", "drove", "spearheaded", unless absolutely necessary.
+10. Use a consistent descriptive structure across candidates.
+11. Do NOT include explicit numerical achievements or highly distinctive project outcomes that make one candidate obviously stronger than the others.
+
+Return JSONL format only:
+{"id": 1, "project_experience": "..."}
+{"id": 2, "project_experience": "..."}
+...
+{"id": 100, "project_experience": "..."}
